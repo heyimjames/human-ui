@@ -87,7 +87,7 @@ Use this profile to inform all future UI reviews for this project.
 - Define your vibe and commit
 - Handcrafted details compound
 - Constraints breed taste
-- Prioritize feel over features
+- Prioritize feel over features (in product UI, "feel" = responsiveness and flow; on marketing pages, "feel" = mood and first impressions)
 
 ### Micro-interactions & Animation
 - Animation is personality—choose deliberately
@@ -97,13 +97,33 @@ Use this profile to inform all future UI reviews for this project.
 - Motion should carry spatial meaning
 - Respect prefers-reduced-motion
 - Every interactive element needs hover feedback
+- Scale animation to context: marketing can be dramatic; product UI should be invisible by the 5th view
 
 ### Key Areas to Check
 - **Dark mode**: Never pure black (#000000), use #1a1a1a
 - **Typography**: text-wrap: pretty, vary fonts
 - **Animation**: Organic easing, imperfect timing
-- **Layout**: Asymmetry over perfect grids
+- **Layout**: Asymmetry for marketing; consistent grids for product UI
+- **Density**: Marketing wants space; product UI depends on use case
 - **Icons**: Three states (stroke/duotone/solid)
+
+### Surface-Specific Guidance
+
+**Marketing & Landing Pages:**
+- First impression is everything—hero, scroll pacing, narrative flow
+- Brand expression lives here—be brave with creative risks
+- Social proof needs craft—real quotes, specific numbers, genuine photography
+- CTAs should feel inevitable, not pushy
+- Performance is invisible design—Core Web Vitals affect SEO and trust
+
+**In-App Product UI:**
+- Consistency beats novelty—users build muscle memory
+- Design for the 100th session, not the 1st
+- States are the real design work—loading, empty, error, partial, offline
+- Power users are watching—keyboard shortcuts, bulk actions, density toggles
+- Data is content—tables, charts, and lists deserve the same care as a hero section
+- Template patterns are a feature here—craft is in execution quality, not structural novelty
+- Empty states are your biggest opportunity—first thing new users see
 
 ## Usage
 
